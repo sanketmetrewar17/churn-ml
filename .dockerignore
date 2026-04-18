@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Data & notebooks (not needed at runtime)
+*.csv
+*.ipynb
+
+# MLflow tracking (not needed at runtime)
+mlruns/
+mlflow.db
+
+# Dev/local files
+.claude/
+.git/
+.gitignore
